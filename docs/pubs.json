@@ -1,11 +1,11 @@
 {
   "source": "openalex",
   "author": "https://openalex.org/A5019943485",
-  "updated": "2026-11-30T14:46:29.787Z",
+  "updated": "2026-12-07T14:31:48.889Z",
   "count": 47,
   "stats": {
     "works": 48,
-    "citations": 674,
+    "citations": 682,
     "h_index": 10,
     "i10_index": 11
   },
@@ -112,7 +112,7 @@
       "venue": "Microchimica Acta",
       "year": 2025,
       "url": "https://doi.org/10.1007/s00604-025-07335-2",
-      "citations": 13
+      "citations": 14
     },
     {
       "title": "Microfluidic Sensor for Microplastic Detection in Saline Freshwater: Enhancements by Wheatstone Bridge and MXene-Coated Electrodes",
@@ -192,7 +192,7 @@
       "venue": "Lecture notes in civil engineering",
       "year": 2023,
       "url": "https://doi.org/10.1007/978-3-031-34593-7_80",
-      "citations": 1
+      "citations": 2
     },
     {
       "title": "On Instantanous Behaviour of Microplastic Contaminants in Turbulent Flow",
@@ -208,7 +208,7 @@
       "venue": "Reviews of Environmental Contamination and Toxicology",
       "year": 2023,
       "url": "https://doi.org/10.1007/s44169-023-00035-z",
-      "citations": 158
+      "citations": 160
     },
     {
       "title": "Preservation, storage, and sample preparation methods for freshwater microplastics – a comprehensive review",
@@ -232,7 +232,7 @@
       "venue": "Marine Pollution Bulletin",
       "year": 2022,
       "url": "https://doi.org/10.1016/j.marpolbul.2022.114160",
-      "citations": 68
+      "citations": 69
     },
     {
       "title": "The Role of Microplastics’ Size and Density on Their Vertical Turbulent Mixing and Transport",
@@ -352,7 +352,7 @@
       "venue": "Canadian Journal of Civil Engineering",
       "year": 2016,
       "url": "https://doi.org/10.1139/cjce-2016-0018",
-      "citations": 7
+      "citations": 8
     },
     {
       "title": "High-order interpolation schemes for shear instability simulations",
@@ -360,7 +360,7 @@
       "venue": "International Journal of Numerical Methods for Heat &amp Fluid Flow",
       "year": 2015,
       "url": "https://doi.org/10.1108/hff-07-2014-0235",
-      "citations": 13
+      "citations": 15
     },
     {
       "title": "Microplastic Entrainment in Turbulent Flow: A Numerical Study",
