@@ -1,11 +1,11 @@
 {
   "source": "openalex",
   "author": "https://openalex.org/A5019943485",
-  "updated": "2026-12-07T14:31:48.889Z",
+  "updated": "2026-12-14T20:17:15.168Z",
   "count": 47,
   "stats": {
     "works": 48,
-    "citations": 682,
+    "citations": 695,
     "h_index": 10,
     "i10_index": 11
   },
@@ -176,7 +176,7 @@
       "venue": "Flow Measurement and Instrumentation",
       "year": 2024,
       "url": "https://doi.org/10.1016/j.flowmeasinst.2024.102666",
-      "citations": 12
+      "citations": 14
     },
     {
       "title": "Microplastics Entrainment in Turbulent Flow: A Numerical Study on the Effect of Shape and Other Physical Particle Properties",
@@ -208,7 +208,7 @@
       "venue": "Reviews of Environmental Contamination and Toxicology",
       "year": 2023,
       "url": "https://doi.org/10.1007/s44169-023-00035-z",
-      "citations": 160
+      "citations": 164
     },
     {
       "title": "Preservation, storage, and sample preparation methods for freshwater microplastics – a comprehensive review",
@@ -216,7 +216,7 @@
       "venue": "Environmental Science Advances",
       "year": 2023,
       "url": "https://doi.org/10.1039/d3va00043e",
-      "citations": 53
+      "citations": 54
     },
     {
       "title": "Turbulent characteristics and anisotropy in breaking surge waves: A numerical study",
@@ -232,7 +232,7 @@
       "venue": "Marine Pollution Bulletin",
       "year": 2022,
       "url": "https://doi.org/10.1016/j.marpolbul.2022.114160",
-      "citations": 69
+      "citations": 71
     },
     {
       "title": "The Role of Microplastics’ Size and Density on Their Vertical Turbulent Mixing and Transport",
@@ -280,7 +280,7 @@
       "venue": "Frontiers in Marine Science",
       "year": 2021,
       "url": "https://doi.org/10.3389/fmars.2021.760649",
-      "citations": 206
+      "citations": 209
     },
     {
       "title": "Turbulent Characteristics and Air Entrainment Patterns in Breaking Surge Waves",
@@ -384,7 +384,7 @@
       "venue": "Journal of Hydraulic Engineering",
       "year": 2008,
       "url": "https://doi.org/10.1061/(asce)0733-9429(2008)134:2(205)",
-      "citations": 33
+      "citations": 34
     }
   ]
 }
