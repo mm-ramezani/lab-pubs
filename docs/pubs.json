@@ -1,15 +1,23 @@
 {
   "source": "openalex",
   "author": "https://openalex.org/A5019943485",
-  "updated": "2026-12-14T20:17:15.168Z",
-  "count": 47,
+  "updated": "2026-12-21T11:25:56.893Z",
+  "count": 48,
   "stats": {
-    "works": 48,
-    "citations": 695,
-    "h_index": 10,
+    "works": 49,
+    "citations": 709,
+    "h_index": 11,
     "i10_index": 11
   },
   "items": [
+    {
+      "title": "Numerical Analysis of Local Scouring at Bridge Piers Induced by Surge Waves",
+      "authors": "Seyed Mohammad Hadi Moosavian, Shooka Karimpour, S. J. Pantazopoulou",
+      "venue": "Journal of Waterway, Port, Coastal, and Ocean Engineering",
+      "year": 2026,
+      "url": "https://doi.org/10.1061/jwped5.wweng-2450",
+      "citations": 0
+    },
     {
       "title": "Effects of block size and arrangement on downstream grid-generated turbulence structures in open-channel flow",
       "authors": "Siamak Seyfi, Ram Balachandar, Shooka Karimpour",
@@ -83,19 +91,19 @@
       "citations": 0
     },
     {
-      "title": "Microplastic Particle Behavior in Turbulent Flows: Insights from Experimental Investigations",
-      "authors": "Siamak Seyfi, Ram Balachandar, Shooka Karimpour",
-      "venue": "Lecture notes in civil engineering",
-      "year": 2025,
-      "url": "https://doi.org/10.1007/978-3-031-95107-7_14",
-      "citations": 0
-    },
-    {
       "title": "Turbulence and Self-Similarity in Classical Hydraulic Jumps",
       "authors": "Mohammadmehdi Ramezani, Shooka Karimpour",
       "venue": "Lecture notes in civil engineering",
       "year": 2025,
       "url": "https://doi.org/10.1007/978-3-031-95107-7_13",
+      "citations": 1
+    },
+    {
+      "title": "Microplastic Particle Behavior in Turbulent Flows: Insights from Experimental Investigations",
+      "authors": "Siamak Seyfi, Ram Balachandar, Shooka Karimpour",
+      "venue": "Lecture notes in civil engineering",
+      "year": 2025,
+      "url": "https://doi.org/10.1007/978-3-031-95107-7_14",
       "citations": 0
     },
     {
@@ -141,10 +149,10 @@
     {
       "title": "Wastewater-induced microplastic biofouling in freshwater: role of particle size and flow velocity",
       "authors": "Gaurav Bhardwaj, Malihe Mohammadiun, Carlos S. Osorio‐González, Satinder Kaur Brar, Shooka Karimpour",
-      "venue": "Environmental Science Advances",
+      "venue": "Environmental Science: Advances",
       "year": 2025,
       "url": "https://doi.org/10.1039/d4va00303a",
-      "citations": 10
+      "citations": 11
     },
     {
       "title": "THE DYNAMIC IMPACT OF SURGE WAVES ON MULTI-COLUMN BRIDGE BENTS",
@@ -160,7 +168,7 @@
       "venue": "Canadian Journal of Civil Engineering",
       "year": 2024,
       "url": "https://doi.org/10.1139/cjce-2024-0145",
-      "citations": 8
+      "citations": 9
     },
     {
       "title": "Turbulent-Induced Transport of Microplastic Contaminants: A Numerical Study",
@@ -208,15 +216,15 @@
       "venue": "Reviews of Environmental Contamination and Toxicology",
       "year": 2023,
       "url": "https://doi.org/10.1007/s44169-023-00035-z",
-      "citations": 164
+      "citations": 166
     },
     {
       "title": "Preservation, storage, and sample preparation methods for freshwater microplastics – a comprehensive review",
       "authors": "Behnam Nayebi, Pratishtha Khurana, Rama Pulicharla, Shooka Karimpour, Satinder Kaur Brar",
-      "venue": "Environmental Science Advances",
+      "venue": "Environmental Science: Advances",
       "year": 2023,
       "url": "https://doi.org/10.1039/d3va00043e",
-      "citations": 54
+      "citations": 56
     },
     {
       "title": "Turbulent characteristics and anisotropy in breaking surge waves: A numerical study",
@@ -224,7 +232,7 @@
       "venue": "Physics of Fluids",
       "year": 2023,
       "url": "https://doi.org/10.1063/5.0130657",
-      "citations": 7
+      "citations": 8
     },
     {
       "title": "Entrainment and vertical mixing of aquatic microplastics in turbulent flow: The coupled role of particle size and density",
@@ -232,7 +240,7 @@
       "venue": "Marine Pollution Bulletin",
       "year": 2022,
       "url": "https://doi.org/10.1016/j.marpolbul.2022.114160",
-      "citations": 71
+      "citations": 72
     },
     {
       "title": "The Role of Microplastics’ Size and Density on Their Vertical Turbulent Mixing and Transport",
@@ -280,7 +288,7 @@
       "venue": "Frontiers in Marine Science",
       "year": 2021,
       "url": "https://doi.org/10.3389/fmars.2021.760649",
-      "citations": 209
+      "citations": 212
     },
     {
       "title": "Turbulent Characteristics and Air Entrainment Patterns in Breaking Surge Waves",
@@ -336,7 +344,7 @@
       "venue": "Environmental Science & Technology",
       "year": 2018,
       "url": "https://doi.org/10.1021/acs.est.7b05207",
-      "citations": 30
+      "citations": 31
     },
     {
       "title": "A novel framework for a new generation of water consumption indicators in LCA and footprint studies",
@@ -360,7 +368,7 @@
       "venue": "International Journal of Numerical Methods for Heat &amp Fluid Flow",
       "year": 2015,
       "url": "https://doi.org/10.1108/hff-07-2014-0235",
-      "citations": 15
+      "citations": 16
     },
     {
       "title": "Microplastic Entrainment in Turbulent Flow: A Numerical Study",
